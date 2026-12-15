@@ -542,7 +542,7 @@ function renderConfidenceCards(nwsPeriods, aifsPeriods, ensembleData) {
     </div>
     <div class="conf-card conf-dm">
       <div class="conf-hdr">
-        <span class="conf-src">DeepMind <span class="conf-sub">WeatherNext 2</span></span>
+        <span class="conf-src">DeepMind <span class="conf-sub">WeatherNext&nbsp;2</span></span>
         <span class="conf-badge badge-pending">HISTORIC ONLY</span>
       </div>
       <div class="conf-temp conf-pending-val">—</div>
