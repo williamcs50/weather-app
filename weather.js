@@ -542,7 +542,7 @@ function renderConfidenceCards(nwsPeriods, aifsPeriods, ensembleData) {
     </div>
     <div class="conf-card conf-dm">
       <div class="conf-hdr">
-        <span class="conf-src">DeepMind <span class="conf-sub">machine learning (v3)</span></span>
+        <span class="conf-src">DeepMind <span class="conf-sub">WeatherNext 2</span></span>
         <span class="conf-badge badge-pending">HISTORIC ONLY</span>
       </div>
       <div class="conf-temp conf-pending-val">—</div>
@@ -687,7 +687,7 @@ function renderScoreboard(accuracy) {
       <div class="score-label">average error · ${accuracy.aifsDays} days</div>
     </div>
     <div class="score-card score-card-dm${accuracy.wnCityFound && accuracy.wnDays > 0 ? '' : ' pending'}">
-      <div class="score-src model-dm">WeatherNext <span class="score-sub">(GenCast v3)</span></div>
+      <div class="score-src model-dm">WeatherNext 2</div>
       <div class="score-pct${accuracy.wnCityFound && accuracy.wnDays > 0 ? '' : ' score-pct-dm'}">${accuracy.wnMae != null ? accuracy.wnMae + '°F' : '—'}</div>
       <div class="score-label">${accuracy.wnCityFound ? (accuracy.wnDays > 0 ? `average error · ${accuracy.wnDays} days` : 'no overlapping dates') : 'no pre-computed data for this city'}</div>
     </div>
